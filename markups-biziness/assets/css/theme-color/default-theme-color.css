@@ -1,0 +1,11 @@
+
+
+
+
+.mu-featured-slider-single::before,
+#mu-counter:before,
+.mu-filter-item-content,
+.mu-simplefilter li:hover,
+.mu-simplefilter li.active,
+.mu-team-content-single:hover {
+	background: #4568DC;  
